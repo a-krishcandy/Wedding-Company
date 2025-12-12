@@ -1,16 +1,24 @@
-# React + Vite
+# Front-End Dev Assignment – Quiz UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project implements the desktop UI from the provided Figma file for the "Front-End Dev. Assignment" quiz screen. It is a static frontend focused on matching the design and layout.
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React (Vite)
+- JavaScript (ES6+)
+- Plain CSS (no UI library)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Desktop-only layout similar to the Figma design.
+- Centered quiz result card with:
+  - Title and quiz meta information.
+  - Score and status section.
+  - Results table showing questions, your answer, correct answer, and result.
+  - Bottom actions: “Back to questions”, “Retry quiz”, “Continue”.
+- Buttons styled with hover states for better UX.
 
-## Expanding the ESLint configuration
+> Note: This is a static UI implementation. The buttons do not change state or navigate between screens.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting started
+
