@@ -21,4 +21,12 @@ This project implements the desktop UI from the provided Figma file for the "Fro
 > Note: This is a static UI implementation. The buttons do not change state or navigate between screens.
 
 ## Getting started
+1. Clone the repository:
+git clone https://github.com/a-krishcandy/Wedding-Company.git
+cd Wedding-Company
 
+Install dependencies:
+npm install
+
+Run the development server:
+npm run dev
